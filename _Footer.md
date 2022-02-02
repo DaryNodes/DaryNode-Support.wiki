@@ -1,0 +1,1 @@
+Find LICENSE [here](https://github.com/DaryNodes/DaryNode-Support/blob/main/LICENSE)
